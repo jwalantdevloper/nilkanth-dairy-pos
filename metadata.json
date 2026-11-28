@@ -1,0 +1,6 @@
+{
+  "name": "Nilkanth Dairy",
+  "description": "Smart Shop Management System for Nilkanth Dairy Farm featuring POS billing, monthly milk customer cards, retail credit (udhar), inventory management, expenses, WhatsApp templates, and business analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
